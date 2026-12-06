@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+styles/*/img/
+styles/*/clips/
+styles/*/*.pptx
+*.mp4
+*.mov
+*.webm
+uploads/
+documents-etudiants/
+node_modules/
