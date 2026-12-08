@@ -49,3 +49,12 @@ Sur la page GitHub : bouton vert **Code**, puis **Download ZIP**. Dézippez : le
 Licence MIT (voir `LICENSE`). Tous les contenus d'exemple sont fictifs. Les images 3D sont calculées par les scripts. Aucune vidéo, photo, logo ou marque de tiers n'est incluse. Les polices citées sont libres mais ne sont pas fournies : les installer depuis leur source.
 
 Si vous utilisez des vidéos, photos ou logos pour vos propres présentations, assurez-vous d'en détenir les droits.
+
+## Mise à jour
+Style 9 « Orbes » ajouté (`styles/orbes/`, `exemples/axi_power Orbes.pptx`). Le skill est désormais centré sur les PowerPoint à Morph.
+
+## Polices du style Diagonale
+Installer Yellowtail et Barlow Condensed (Google Fonts, licence OFL). Sans elles, PowerPoint utilise une police de remplacement.
+
+## Analyse des références
+Voir `references/analyse-reference.md` : méthode à 10 images/s, tableau de chorégraphie, durées Morph par diapo.
